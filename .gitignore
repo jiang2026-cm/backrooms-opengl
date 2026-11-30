@@ -1,0 +1,11 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.bmp
+
+# 过渡版（室友独立工程另存，本仓库不收录）
+screenshots_alt/
+docs/*（B）.docx
+docs/make_doc_b.py
