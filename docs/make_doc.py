@@ -156,7 +156,7 @@ lines = [
     "src/glad.c —— GLAD 函数加载实现",
     "include/Shader.h、include/Camera.h —— 课程提供的着色器与相机封装",
     "shaders/world.vert、world.frag、hud.vert、hud.frag —— 独立着色器文件，运行时读取",
-    "screenshots/ —— 场景截图（bmp 原始输出与 png 转换版）",
+    "screenshots/ —— 场景截图（png 版）",
 ]
 for line in lines:
     p = doc.add_paragraph(style="List Bullet")
@@ -168,7 +168,7 @@ for line in lines:
 
 # ---------- 六 ----------
 h("六、提交内容")
-para("源码与工程文件已上传至公开代码仓库：__________________________（仓库地址）")
+para("源码与工程文件已上传至公开代码仓库：https://github.com/jiang2026-cm/backrooms-opengl")
 para("仓库内容包含 src、include、shaders 三个源码目录、工程文件、本说明文档与截图，不含编译中间产物。")
 para("复现步骤：克隆仓库 → 用 VS2022 打开 Backrooms.sln → 选择 x64 编译 → 在该目录下运行 bin\\Debug\\Backrooms.exe。"
      "依赖的 GLFW、GLAD、GLM 头文件与库已放在 D:\\OpenGL\\include 与 D:\\OpenGL\\libs，工程中已配置好相应路径。")
